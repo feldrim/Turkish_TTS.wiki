@@ -11,16 +11,16 @@ Program üç ana kısımdan oluşmaktadır:
 Program kurulduktan sonra F1 tuşuna basarak programın fonksiyonları hakkındaki açıklamaları dinleyebilirler.
 
 **Programı hazırlayanlar:**
-Prof. Dr. Altay Güvenir (Email: guvenir@cs.bilkent.edu.tr)
-Engin Demir
-Celal Ziftçi
-Fırat Kart
-Orhan Üçtepe
+* Prof. Dr. Altay Güvenir (Email: guvenir@cs.bilkent.edu.tr)
+* Engin Demir
+* Celal Ziftçi
+* Fırat Kart
+* Orhan Üçtepe
 
 Bu program Bilkent Üniversitesi Bilgisayar Mühendisliği Bölümünde hazırlanmıştır. Görme özürlü vatandaşlarımıza bir hizmet olarak yapılmış olup, ücret karşılığı satılamaz.
 
 Oku4.0 sürümünün gerçekleştirilmesi Microsoft Research tarafından 2003-239 nolu kontrat ile desteklenmiştir. Proje Sayfası
 
-Not: Bu program virüs testinden geçirilmiştir. Ancak yine de bu program nedeniyle bilgisayarınızda ortaya çıkabilecek sorunlar için sorumluluk kabul edilmez.
+**Not:** Bu program virüs testinden geçirilmiştir. Ancak yine de bu program nedeniyle bilgisayarınızda ortaya çıkabilecek sorunlar için sorumluluk kabul edilmez.
 
 **Kaynak:** [http://www.cs.bilkent.edu.tr/~guvenir/Oku/oku4.htm](http://www.cs.bilkent.edu.tr/~guvenir/Oku/oku4.htm) (_Erişim tarihi: 15 Temmuz 2016_)
